@@ -1,0 +1,82 @@
+{
+  "src/prepare_real_tem_dataset.py": {
+    "sha256": "6bb15fed84adeef4fee4e6e621f65b64382f626fd552dd3ee82b56be2d14c005",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/prepare_real_tem_dataset.py"
+  },
+  "src/metrics.py": {
+    "sha256": "87ba3e5348870de9f0365fdf52adbb1964d910c0a850804a6e105bc0740817ae",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/metrics.py"
+  },
+  "src/train_voxelmorph.py": {
+    "sha256": "b5fceca639662f657727196b9dce21f814e0b298b96e29b79d9377138a532297",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/train_voxelmorph.py"
+  },
+  "src/utils.py": {
+    "sha256": "cca20d1136056cfe9e3fbc7dd01acba10cf281e02fdb9aa5f871db45e6379d69",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/utils.py"
+  },
+  "src/loss.py": {
+    "sha256": "ef9c7a02abfd36ca4d2ad809f0ddba758c781f5c914696ecbc9ba7b4c352507a",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/loss.py"
+  },
+  "src/train.py": {
+    "sha256": "cbb28850451b21f6d7b5b7cf8f66acf54cf9f61b0fa5e6cf8748a091e8c8ab81",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/train.py"
+  },
+  "src/dataset.py": {
+    "sha256": "5b4f9174d0ea0434020a6084c0c56fc9d600d1f1b5126fe9d35c5ddd546b2a4f",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/dataset.py"
+  },
+  "src/predict.py": {
+    "sha256": "f7a7ece15374ddcb55c251c61c98d776e6ea1ee6bc82946e6b2de780799576a9",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/predict.py"
+  },
+  "src/model.py": {
+    "sha256": "ce2d1f1fe546a6eefe6b54f957eb1bdc428f136ac8ccb07d85585072ae12d47d",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/model.py"
+  },
+  "src/log.py": {
+    "sha256": "448e5fd10f70a2f6147ac15e5e3fc5699877437320d723b550f3f644c36497fd",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/log.py"
+  },
+  "src/baselines.py": {
+    "sha256": "662b02f4af8424a3bb82157487e03e08ebbf3de2be4b3e7e7701308d789e7a16",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/baselines.py"
+  },
+  "src/eval_focal.py": {
+    "sha256": "a61134b9b6969c8d175e3500b4bd8374e7b702c38f7f39120b74110282e3dcde",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/eval_focal.py"
+  },
+  "src/_render_tem_annotations.py": {
+    "sha256": "5832e9e58294902b0269025a00431fd4915855fb44b4dae65b5a82c60db7955f",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/_render_tem_annotations.py"
+  },
+  "src/idir_baseline.py": {
+    "sha256": "bcfdcd95d2858781085d707fecc5819c83352c2945075268ff8c122c1140361f",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/idir_baseline.py"
+  },
+  "src/eval.py": {
+    "sha256": "7194d1bf6d4ffee43e26d3d751547627026f7ee8b65ce6e4e5cacc65aaff7234",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/eval.py"
+  },
+  "src/real_world_results.py": {
+    "sha256": "0e9d14fc496849b5a0049ba204db0223020d9854366cc9b8250d5a67d48f29b3",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/real_world_results.py"
+  },
+  "src/registration.py": {
+    "sha256": "db3821420e97b3684e6b12942a6bc496f49f369e77824a89ce3b1302d320afcf",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/registration.py"
+  },
+  "src/swin_transformer_v2/model.py": {
+    "sha256": "fb01fcd4ccabcb62747dad55914469d534b0bb39fa43fabded1a3c76225a2c93",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/swin_transformer_v2/model.py"
+  },
+  "src/swin_transformer_v2/model_parts.py": {
+    "sha256": "70cdc86efba3e968db7848992ec2f84db91d985f60751970e67c6ec9002dd564",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/swin_transformer_v2/model_parts.py"
+  },
+  "src/swin_transformer_v2/__init__.py": {
+    "sha256": "aeb3b56aece2c978cdbbece6c481ed3728ec079c1b1ab647fc06012747c199b2",
+    "source": "independent_experiments/figshare_preparation_20261103_minimal/staging/UQ_INR/src/swin_transformer_v2/__init__.py"
+  }
+}

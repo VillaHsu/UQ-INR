@@ -1,0 +1,22 @@
+{
+  "doi": "10.6084/m9.figshare.34908264",
+  "version": 1,
+  "archives": [
+    {
+      "kind": "weights",
+      "filename": "01_code_and_weights.zip",
+      "url": "https://ndownloader.figshare.com/files/71063943",
+      "bytes": 1382930259,
+      "sha256": "21659dff816a3372d6a1186475f586867392689c0e1d21f1e4c02bed8344442f",
+      "figshare_md5": "1d5970e58f2cf1adff8a9a50291854c3"
+    },
+    {
+      "kind": "datasets",
+      "filename": "02_datasets.zip",
+      "url": "https://ndownloader.figshare.com/files/71063946",
+      "bytes": 3416896664,
+      "sha256": "34fc9ddb51a774d0bc4adf78603f470681227ba03fb751fa6f9296ca1a8b85b5",
+      "figshare_md5": "9d66dd993cc06d73fb27c649151c170b"
+    }
+  ]
+}
