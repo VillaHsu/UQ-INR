@@ -1,6 +1,6 @@
 # UQ-INR: test-time alignment for multi-focus TEM
 
-Code for **Robust Multi-Focus TEM Image Analysis via SAHI-Enhanced Elastic Drift Correction**.
+Code for **Robust Cavity Detection in Multi-Focus TEM Images via SAHI-Enhanced Elastic Drift Correction**.
 
 UQ-INR aligns an over-focused TEM image to an under-focused reference using an implicit deformation network. Image similarity, detector-prediction consistency and uncertainty weighting guide registration. The resulting composite is evaluated by the same frozen INR-TEM detector used for the comparison methods.
 
@@ -83,15 +83,14 @@ python scripts/reproduce.py --reference-summary
 | Result group | Study / dataset / method |
 |---|---|
 | Rigid UQ-INR | `0918 / rigid / uqinr` |
-| Elastic main comparison UQ-INR | `0917 / elastic / uqinr` |
+| Elastic UQ-INR (Tables 1b and 2b) | `0918 / elastic / uqinr` |
 | Geometric and entropy controls | `0918 / rigid or elastic / geometric or entropy` |
 | Unweighted consistency | `0921 / rigid or elastic / unweighted` |
-| Elastic controlled-ablation UQ-INR | `0918 / elastic / uqinr` |
 | Focal geometric and UQ-INR | `0918 / focal / geometric or uqinr` |
 | Mixed and real TEM UQ-INR | `0917 / mixed or real / uqinr` |
 | Recorded focal/real baseline runs | Inspect `--list --study baseline` |
 
-Study codes identify archived experiment protocols. Elastic main-comparison and controlled-ablation results use different recorded runs; do not combine their averages. The simple script calls unweighted consistency `consistency`, whereas recorded replay calls it `unweighted`.
+Study codes identify archived experiment protocols. The simple script calls unweighted consistency `consistency`, whereas recorded replay calls it `unweighted`.
 
 Replay outputs include commands, console logs, `metrics.json`, observer diagnostics where applicable, and evaluator visualizations. A completed batch produces `selected_attempts.json` and `summary.csv` under `outputs/reproductions/`. Only the explicitly selected successful runs in that batch are summarized. `reproduction/reference_summary.csv` contains the archived reference summary.
 
